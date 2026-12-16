@@ -1,0 +1,32 @@
+// Scss Document
+.navbar {
+  // Contenedor principal del botón y el menú
+  .navbar-nav {
+    position: relative;
+    display: inline-block;
+
+    // Menú oculto por defecto
+    &-menu {
+      display: none; 
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #fff;
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+      list-style: none;
+      padding: 10px;
+      min-width: 150px;
+    }
+
+    // Acción: Cuando pasas el cursor sobre el contenedor (.dropdown:hover)
+    &:hover {
+      .nav-item {
+        display: block; // Muestra el menú
+      }
+      
+     /* .dropdown-trigger {
+        background-color: #e0e0e0; // Opcional: Cambia el estilo del botón al estar activo
+      }*/
+    }
+  }
+}
