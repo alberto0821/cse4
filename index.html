@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="h-100">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, proxy-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Coordinaci&oacute;n de Sistemas Escolares</title>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+<meta name="csrf-param" content="_csrf-frontend">
+<meta name="csrf-token" content="8QDchmKAh_Wk_eTwcuOq6MA2AMZYWhK5KsSb3jJ3EHy9TY3lFMzFk_7Pqb0LsZOklXtaoh0jI_BctP-HewEoIw==">
+<!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">-->
+<!--<link href="https://www.azc.uam.mx/assets/1e996e89/swiper-bundle.min.css" rel="stylesheet">-->
+<link rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" crossorigin="anonymous"/>	
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+<!--<link href="./css/animate.css" rel="stylesheet">-->
+<link href="./css/site2.css" rel="stylesheet">
+<link href="https://www.azc.uam.mx/assets/71b73628/css/scroll-top.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column h-100">
+<header>
+  <div class="containers">
+   <div class="barraRoja">
+  <div class="barraRoja__tools">
+    <div class="tool__link-accesos"><a class="tool__link" href="https://www.uam.mx/calendario/index.html" target="_blank"><img class="tool__link-img" src="https://www.azc.uam.mx/imgs/icons/calendario.png" alt=""><span>Calendario Escolar</span></a><a class="tool__link" href="https://www.azc.uam.mx/directorio-uama"><img class="tool__link-img" src="https://www.azc.uam.mx/imgs/icons/telefono.png" alt=""><span>Directorio</span></a><a class="tool__link" href="https://mail.google.com/a/azc.uam.mx" target="_blank"><img class="tool__link-img" src="https://www.azc.uam.mx/imgs/icons/correo.png" alt=""><span>Correo Institucional</span></a></div>
+    <div class="tool__link-redes"><a  href="https://www.azc.uam.mx/buscar" title="Buscar..."><img src="./imgs/logos/buscar.png" alt=""></a><a href="https://www.facebook.com/cse.azc.uam/" title="Facebook" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/facebook.png" alt=""></a><a href="#" title="CSE" target="_self"><img src="./imgs/logos/door_in.png" alt=""></a></div>
+  </div>
+</div>
+<!----------->
+<div class="menu2">
+  <div class="menu__logo"><a href="https://www.azc.uam.mx/" title="UAM Azcapotzalco"><img id="imgCSE" class="img-fluid" src="./imgs/logos/uam.png" alt=""></a></div>
+  <div>
+    <nav class="navbar navbar-expand sticky-top --bs-white">
+      <div class="container-fluid"><a class="navbar-brand" href="#"><img src="./imgs/logos/cse.svg" alt="CSE" width="40" height="24"></a>
+        <div class="nav-overflow" data-bs-toggle="nav-overflow">
+          <ul class="nav navbar-nav">
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Licenciatura</button>
+              <div class="menu"><a class="menu-item" href="https://admision.uam.mx/" target="_blank">Admisi&oacute;n</a><a class="menu-item" href="#" target="_self">Nuevo ingreso</a><a class="menu-item" href="#" target="_self">Cambio de carrera, divisi&oacute;n y/o unidad</a><a class="menu-item" href="https://www.uam.mx/licenciaturas/licenciaturas_por_unidad.html" target="_blank">Planes y programas de estudio</a><a class="menu-item" href="https://www.uam.mx/calendario/index.html" target="_blank">Calendario Escolar</a><a class="menu-item" href="#" target="_self">Tr&aacute;mites escolares</a><a class="menu-item" href="#" target="_self">Estadisticas</a><a class="menu-item" href="https://becas.uam.mx/" target="_blank">Becas UAM</a><a class="menu-item" href="https://dse.uam.mx/claves-dgp-sep/" target="_blank">Claves SEP</a><a class="menu-item" href="https://alumnosa.uam.mx:8443/sae/" target="_blank">Modulo de Informaci&oacute;n Escolar</a></div>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Posgrado</button>
+              <div class="menu"><a class="menu-item" href="https://admision.uam.mx/" target="_blank">Admisi&oacute;n</a><a class="menu-item" href="#" target="_self">Nuevo ingreso</a><a class="menu-item" href="https://www.uam.mx/posgrados/maestrias.html" target="_blank">Planes y programas de estudio</a><a class="menu-item" href="https://www.uam.mx/calendario/index.html" target="_blank">Calendario Escolar</a><a class="menu-item" href="#" target="_self">Tr&aacute;mites escolares</a><a class="menu-item" href="#" target="_self">Estadisticas</a><a class="menu-item" href="https://becas.uam.mx/" target="_blank">Becas UAM</a><a class="menu-item" href="https://dse.uam.mx/claves-dgp-sep/" target="_blank">Claves SEP</a><a class="menu-item" href="https://siae.uam.mx:8443/sae/pos/EPRCWBUGI001" target="_self">Modulo de Informaci&oacute;n Escolar</a></div>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Titulaci&oacute;n y Egresados</button>
+              <div class="menu"><a class="menu-item" href="#" target="_self">Certificado total de estudios</a><a class="menu-item" href="#" target="_self">Conclusi&oacute;n de creditos por experiencia laboral</a><a class="menu-item" href="#" target="_self">Titulaci&oacute;n licenciatura</a><a class="menu-item" href="#" target="_self">Titulaci&oacute;n Posgrado</a><a class="menu-item" href="https://becas.uam.mx/" target="_blank">Becas UAM</a><a class="menu-item" href="https://dse.uam.mx/cedula-profesional-electronica/" target="_blank">C&eacute;dula Profesional Electr&oacute;nica</a><a class="menu-item" href="https://dse.uam.mx/archivo-electronico-de-titulo-profesional-diploma-o-grado-academico/" target="_self">Archivo Electr&oacute;nico de T&iacute;tulo Profesional, Diploma o Grado Acad&eacute;mico</a><a class="menu-item" href="https://dse.uam.mx/acreditacion-de-estudios/" target="_blank">Acreditaci&oacute;n de Estudios</a><a class="menu-item" href="#" target="_self">Tr&aacute;mites escolares</a><a class="menu-item" href="#" target="_self">Estadisticas</a><a class="menu-item" href="https://egresados.uam.mx/credencial_egresado.html" target="_blank">Credencial de Egresado</a><a class="menu-item" href="https://juno.uam.mx:8443/srh/web/egwbt001" target="_self">Modulo de Egresados</a></div>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Acad&eacute;micos</button>
+              <div class="menu"><a class="menu-item" href="https://admision.uam.mx/" target="_blank">Firma electr&oacute;nica</a><a class="menu-item" href="https://www.uam.mx/calendario/index.html" target="_blank">Calendario Escolar</a><a class="menu-item" href="#" target="_self">Estadisticas</a><a class="menu-item" href="https://sae.uam.mx/siae/acceso_siia.html" target="_blank">Modulo de acad&eacute;micos</a></div>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">CSE</button>
+              <div class="menu"><a class="menu-item" href="#" target="_self">Acerca de</a><a class="menu-item" href="#" target="_self">Secci&oacute;n de Resgistro Escolar</a><a class="menu-item" href="#" target="_self">Secci&oacute;n de Registro Acad&eacute;mico</a>
+                <hr class="menu-divider">
+                <a class="menu-item" href="https://www.uam.mx/legislacion/index.html#:~:text=Alumnado,%20Estudios%20y%20Condiciones%20para%20Cursarlos" target="_blank">Legislaci&oacute;n</a><a class="menu-item" href="#" target="_self">Directorio</a><a class="menu-item" href="#" target="_self">Preguntas frecuentes</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+	</div>	  
+</header>
+<main role="main" class="flex-shrink-0">
+  <div class="containers">
+    <div class="site-index">
+      <div class="body-content">
+		  <div>&nbsp;</div>
+		   <div class="col-md-12" align="center">
+            <h2 class="titulo-rojo">Coordinaci&oacute;n de Sistemas Escolares UAM Azcapotzalco</h2>
+          </div>
+		  <!----------Carrusel----------->
+		  
+		  <div class="container">
+		  <!----->
+		  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-autoplay="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar1.jpeg" alt="">
+    </div>
+    <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar2.jpeg" alt="">
+    </div>
+    <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar3.jpeg" alt="">
+    </div>
+	 <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar4.jpeg" alt="">
+    </div>
+    <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar5.jpeg" alt="">
+    </div>
+	 <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar6.jpeg" alt="">
+    </div>
+    <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar7.jpeg" alt="">
+    </div>
+	 <div class="carousel-item">
+       <img class="d-block w-100 rounded-5" src="./imgs/backgrounds/bar8.jpeg" alt="">
+    </div> 
+  </div>
+  <div class="d-flex justify-content-between align-items-center">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2" aria-label="Slide 3"></button>
+	  <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="4" aria-label="Slide 5"></button>
+	  <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="5" aria-label="Slide 6"></button>
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="6" aria-label="Slide 7"></button>	
+	  <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="7" aria-label="Slide 8"></button>	
+    </div>
+    <div>
+      <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#carouselExampleAutoplaying" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
+        <span class="carousel-icon-pause" aria-hidden="true"></span>
+        <span class="carousel-icon-play" aria-hidden="true"></span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</div>
+		  </div>
+		   <!-----fin-----Carrusel----------->
+		<div class="bg-light d-flex align-items-center justify-content-center vh-75">
+		   <div class="container text-center">
+        <div class="col-md-12" align="center">
+          <h2 class="titulo-rojo">Modulos de informaci&oacute;n</h2>
+          </div>
+        <div>&nbsp;</div>
+        <!-- Contenedor centrado con Bootstrap -->
+        <div class="d-flex justify-content-center align-items-center mb-4">
+            <div class="scene">
+                <div class="cube" id="imageCube">
+                    <!-- Las 4 caras horizontales con imágenes asignadas -->
+                    <div class="cube__face cube__face--front">
+                        <a href="https://alumnosa.uam.mx:8443/sae/" target="_blank"><img src="./imgs/backgrounds/licenciatura.jpg" alt="licenciatura"></a>
+                    </div>
+                    <div class="cube__face cube__face--right">
+                         <a href="https://juno.uam.mx:8443/srh/web/egwbt001" target="_blank"><img src="./imgs/backgrounds/egresados.jpg" alt="Imagen 2"></a>
+                    </div>
+                    <div class="cube__face cube__face--back">
+                         <a href="https://sae.uam.mx/siae/acceso_siia.html" target="_blank"><img src="./imgs/backgrounds/academicos.jpg" alt="Imagen 3"></a>
+                    </div>
+                    <div class="cube__face cube__face--left">
+                         <a href="https://siae.uam.mx:8443/sae/pos/EPRCWBUGI001" target="_blank"><img src="./imgs/backgrounds/posgrado.jpg" alt="Imagen 4"></a>
+                    </div>
+                    
+                    <!-- Las 2 caras verticales se quedan sin imágenes -->
+                    <div class="cube__face cube__face--top"></div>
+                    <div class="cube__face--bottom"></div>
+                </div>
+            </div>
+        </div>
+<div>&nbsp;</div>
+		<div>&nbsp;</div>	   
+		<div>&nbsp;</div>
+        <div align="center" class="text-muted small" style="color: crimson;">Pasa el cursor sobre el cubo para pausar la rotación</div>
+    </div>
+		  </div>  
+		  <!---------------------------->
+		  <!---------Avisos------------->
+		  <div class="container">
+    <h2 class="text-center mb-4">Cartelera de Pósters</h2>
+    <!-- Bootstrap Carousel -->
+	<div id="posterSlider" class="carousel slide" data-bs-autoplay="true">
+    <!--<div id="posterSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">-->
+        <div class="carousel-inner">
+            <?php
+            // 1. Definir la ruta de la carpeta de imágenes
+            $dir = "./imgs/avisos/";
+            // 2. Obtener todas las imágenes válidas (.jpg, .jpeg, .png, .webp)
+            $imagenes = glob($dir . "*.{jpg,jpeg,png,webp}", GLOB_BRACE);
+            // 3. Verificar si hay imágenes en la carpeta
+            if (count($imagenes) > 0) {
+                $active = true; // Flag para activar el primer elemento
+                foreach ($imagenes as $index => $rutaImagen) {
+                    // Si es la primera imagen, añade la clase 'active' requerida por Bootstrap
+                   $claseActive = $active ? 'active' : '';
+                    $active = false; // Desactivar para el resto de vueltas
+                    ?>
+    <div class="carousel-item" align="center">
+                            <img src="<?php echo $rutaImagen; ?>" class="d-block dvh-100 rounded-5" alt="Póster <?php echo $index + 1; ?>">
+                        </div>
+                    <?php
+                }
+            } else {
+                // Mensaje en caso de que la carpeta esté vacía
+                echo '<div class="carousel-item active"><div class="text-center p-5"><h5>No se encontraron imágenes en la carpeta.</h5></div></div>';
+            }
+            ?>
+        </div>
+
+        <!-- Controles de Navegación (Flechas) -->
+       <div class="d-flex justify-content-between align-items-center">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#posterSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#posterSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#posterSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div>
+      <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#posterSlider" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
+        <span class="carousel-icon-pause" aria-hidden="true"></span>
+        <span class="carousel-icon-play" aria-hidden="true"></span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#posterSlider" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#posterSlider" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+    </div>
+</div>
+		  <!------------------->
+		  <!------------------->
+		  <!---------------------->
+		<!---------------------->
+		   
+        
+       
+       <div class="contenido-int">
+        
+        </div>
+		<!---------------------->
+		<!---------------------->
+	    <div class="col-md-12" align="center">
+          <h2 class="titulo-rojo">Estadisticas</h2>
+          </div>  
+		<div>
+		<div class="grid  place-items-center text-center grid-cols-6 py-12">
+  <div><a href="#" style="color: inherit; text-decoration: none;"><i class="bi bi-bar-chart-line fg-danger" style="font-size: 10rem;"></i><br>Estadisticas</a></div>
+  <div><a href="#" style="color: inherit; text-decoration: none;"><i class="bi bi-envelope-at" style="font-size: 10rem; color: cornflowerblue;"></i><br>Correo institucional</a></div>
+  <div><a href="#" style="color: inherit; text-decoration: none;"><i class="bi bi-calendar4-week fg-danger" style="font-size: 10rem;"></i><br>Calendario</a></div>
+  <div>Column</div>
+  <div>Column</div>
+  <div>Column</div>
+</div>	
+		<!---------------------->
+		<!---------------------->
+		<!----------------------->
+		<!----------------------->	
+		<!---------------------->
+		<!---------------------->
+		<!----------------------->
+		<!----------------------->
+		<div class="grid  place-items-center text-center grid-cols-6">
+  <div class="p-12">Column</div>
+  <div>Column</div>
+  <div>Column</div>
+  <div>Column</div>
+  <div>Column</div>
+  <div>Column</div>
+</div>
+		<!---------------------->
+		<!---------------------->
+		<!---------------------->
+		<!---------------------->
+	    <div class="col-md-12" align="center">
+          <h2 class="titulo-rojo">Divisiones Acad&eacute;micas</h2>
+          </div>  
+		<div>
+	
+			<div class="contains-inline py-12">
+  <div class="card-group">
+			 <a href="#" class="card hover-lift text-decoration-none"><div class="card theme-inverse">
+<img src="imgs/backgrounds/CBI.jpg" class="card-img" alt="...">
+  <div class="card-img-overlay">
+    <h4 class="card-title"></h4>
+    <p class="card-text"></p>
+    <p class="card-text"><small></small></p>
+  </div>
+				 </div></a>
+	  <a href="#" class="card hover-lift text-decoration-none"><div class="card theme-inverse">
+<img src="imgs/backgrounds/CSH.jpg" class="card-img" alt="...">
+  <div class="card-img-overlay">
+    <h4 class="card-title"></h4>
+    <p class="card-text"></p>
+    <p class="card-text"><small></small></p>
+  </div>
+				 </div></a>
+	  <a href="#" class="card hover-lift text-decoration-none"><div class="card theme-inverse">
+<img src="imgs/backgrounds/CAD.jpg" class="card-img" alt="...">
+  <div class="card-img-overlay">
+    <h4 class="card-title"></h4>
+    <p class="card-text">T</p>
+    <p class="card-text"><small></small></p>
+  </div>
+				 </div></a>
+				</div></div>
+		<!--------------------->	
+		</div>  
+		<!---------------------->
+		<!---------------------->  
+		<!---------------------->  
+		<!----------------------> 
+      </div>
+    </div>
+    <a style="display: none;" href="#ventana1" id="clic" class="btn btn-danger" data-toggle="modal">Modal</a> 
+	</div>
+</main>
+<div class="footer">
+  <div class="footer__columnas">
+    <div class="footer__links">
+      <h4 class="footer__subtitulo">Enlaces directos</h4>
+      <a href="https://www.azc.uam.mx/rectoria">Rectoría de Unidad</a> <a href="https://www.azc.uam.mx/secretaria">Secretaría de Unidad</a> <a href="https://www.azc.uam.mx/coord-academica-unidad">Coordinación Académica de Unidad</a> <a href="https://www.azc.uam.mx/oficina-comunicacion/identidad">Imagen Institucional</a> <a href="https://www.azc.uam.mx/docs/proteccioncivil/PlanoPuntosReunionUAMA.pdf" target="_blank">Mapa de la Unidad</a> <a href="https://www.transparencia.uam.mx/" target="_blank">Transparencia</a> <a href="https://www.azc.uam.mx/transparencia" target="_self">Transparencia UAM-A</a> <a href="https://transparencia.uam.mx/contraloriasocial/" target="_blank">Contraloría Social</a> <a href="https://www.azc.uam.mx/proteccion-civil">Protección Civil</a> </div>
+    <div class="footer__ubicacion">
+      <div class="footer__ubicacion-info">
+        <h4 class="footer__subtitulo">Contáctanos</h4>
+        <p> Av. San Pablo No. 420 Col. Nueva el Rosario C.P. 02128 <br>
+          Alcaldía Azcapotzalco, CDMX </p>
+        <p> <a href="mailto:ccse@azc.uam.mx">ccse@azc.uam.mx</a> </p>
+        <p> <a href="tel:(52) 55-5318-9307">Tel (52) 55-5318-9307</a> </p>
+		<p> <a href="tel:(52) 55-5318-9288">Tel (52) 55-5318-9288</a> </p>
+		<p> <a href="tel:(52) 55-5318-9291">Tel (52) 55-5318-9291</a> </p>
+		<p> <a href="tel:(52) 55-5318-9293">Tel (52) 55-5318-9293</a> </p>
+		<p> <a href="tel:(52) 55-5318-9289">Tel (52) 55-5318-9289</a> </p>   
+      </div>
+    </div>
+    <div class="footer__links-unidades">
+      <div class="footer__links-unidades-lista">
+        <h4 class="footer__subtitulo">Unidades</h4>
+        <a class="uni__rec" href="https://www.uam.mx/" title="Rectoría General" target="_blank">Rectoría General</a> <a class="uni__azc" href="https://www.azc.uam.mx/" title="Azcapotzalco" target="_blank">Azcapotzalco</a> <a class="uni__cua" href="https://www.cua.uam.mx/" title="Cuajimalpa" target="_blank">Cuajimalpa</a> <a class="uni__izt" href="https://www.izt.uam.mx/" title="Iztapalapa" target="_blank">Iztapalapa</a> <a class="uni__ler" href="https://www.ler.uam.mx/" title="Lerma" target="_blank">Lerma</a> <a class="uni__xoc" href="https://www.xoc.uam.mx/" title="Xochimilco" target="_blank">Xochimilco</a> </div>
+      <div class="footer__redes">
+        <div class="redes__icon crece-2"><a class="" href="https://www.facebook.com/pages/UAM-AZCAPOTZALCO-COMUNICACI%C3%93N/528079990608175" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/facebook.png" width="100%" alt="" title="Facebook"></a> </div>
+        <div class="redes__icon crece-2"><a class="" href="https://www.instagram.com/uamazcapotzalco" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/instagram.png" width="100%" alt="" title="Instagram"></a> </div>
+        <div class="redes__icon crece-2"><a class="" href="https://x.com/UAMAzcOficial" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/x.png" width="100%" alt="" title="X"></a> </div>
+        <div class="redes__icon crece-2"><a class="" href="https://www.tiktok.com/@uamazcapotzalco?_t=ZM-8uldYgWsVMb&amp;_r=1" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/tiktok.png" width="100%" alt="" title="Tiktok"></a> </div>
+        <div class="redes__icon crece-2"><a class="" href="https://www.youtube.com/channel/UCs4r96F96HJPxgBIm6n2Y5w" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/youtube.png" width="100%" alt="" title="Youtube"></a> </div>
+        <div class="redes__icon crece-2"><a class="" href="https://www.linkedin.com/company/uam-azcapotzalco/" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/linkedin.png" width="100%" alt="" title="LinkedIn"></a> </div>
+        <div class="redes__icon crece-2"><a class="" href="https://letterboxd.com/UamAzcapotzalco/" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/letterbox.png" width="100%" alt="" title="Letterbox"></a> </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer__logos">
+    <div class="footer__logos-item footer__logo-buzon crece-1"><a href="https://www.azc.uam.mx/buzon" title="Buzón UAM-A" target="_self"><img src="https://www.azc.uam.mx/imgs/logos/buzon.png" alt=""></a></div>
+    <div class="footer__logos-item footer__logo-radio crece-1"><a href="https://uamradio.uam.mx/" title="https://uamradio.uam.mx/" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/new/uamradio.png" alt=""></a></div>
+    <div class="footer__logos-item crece-1"><a href="https://www.fundacionuam.org/" title="https://www.fundacionuam.org/" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/new/fundacion.png" alt=""></a></div>
+  </div>
+  <div class="footer__copy"> &copy; Copyright 2026 Universidad Autónoma Metropolitana, Unidad Azcapotzalco </div>
+</div>
+<a id="btn-top-scroller" class="bluezed-scroll-top" href="#"><i class="bluezed-scroll-top-circle fa fa-angle-up scrollTop"></i></a>
+<div class="icono-ia"> <a href="https://chatgpt.com/g/g-6835f08d836c8191beb76a41c9549000-uam-azcapotzalco" target="_blank"><img src="https://www.azc.uam.mx/imgs/icons/new/ia.png" alt=""></a> </div>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>	
+<!--<script src="https://www.azc.uam.mx/assets/1e996e89/swiper-bundle.min.js"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>	
+<script src="https://www.azc.uam.mx/assets/ed831614/jquery.js"></script> 
+<script src="https://www.azc.uam.mx/assets/971d9800/yii.js"></script> 
+<script src="https://www.azc.uam.mx/assets/82ceeecb/js/animation.js"></script> 
+<!--<script src="https://www.azc.uam.mx/assets/a4bf173e/js/bootstrap.bundle.js"></script>-->
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+<script src="https://www.azc.uam.mx/assets/71b73628/js/scroll-top.js"></script>
+ <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('El cubo 3D está listo y rotando.');
+            // Aquí podrías agregar lógica adicional si necesitas manipular el cubo con JS
+        });
+    </script>	
+<script>var mySwiper = new Swiper("#w0-swiper",{"loop":true,"pagination":{"el":".swiper-pagination","clickable":true,"renderBullet":function (index, className) {
+return '<span class="' + className + '">' + '' + '</span>';
+},
+},"navigation":{"nextEl":".swiper-button-next","prevEl":".swiper-button-prev"},"breakpoints":{"1200":{"slidesPerView":2,"spaceBetween":30},"992":{"slidesPerView":2,"spaceBetween":20},"768":{"slidesPerView":2,"spaceBetween":10},"480":{"slidesPerView":1,"spaceBetween":5}},"centeredSlides":true,"scrollbar":{"el":".swiper-scrollbar","hide":true}})
+var mySwiper = new Swiper("#w1-swiper",{"loop":true,"pagination":{"el":".swiper-pagination","clickable":true,"renderBullet":function (index, className) {
+return '<span class="' + className + '">' + '' + '</span>';
+},
+},"navigation":{"nextEl":".swiper-button-next","prevEl":".swiper-button-prev"},"breakpoints":{"1200":{"slidesPerView":4,"spaceBetween":30},"992":{"slidesPerView":3,"spaceBetween":20},"768":{"slidesPerView":2,"spaceBetween":10},"480":{"slidesPerView":1,"spaceBetween":5}},"autoplay":{"delay":3000,"disableOnInteraction":true},"centeredSlides":true,"scrollbar":{"el":".swiper-scrollbar","hide":true}})</script> 
+<script>jQuery(function ($) {
+
+//efecto hover en menu excepto xs,sm
+if(window.matchMedia("(min-width: 768px)").matches) {
+$(".navbar li.dropdown").hover(
+function() { 
+$(this).find(".dropdown-menu").first().stop(true, true).fadeIn(600); 
+},
+
+function() {
+$(this).find(".dropdown-menu").first().stop(true, true).fadeOut(200); 
+}
+);
+} 
+
+
+var idioma = "español"
+
+//fijar menu a top
+if(idioma != "ingles"){
+altura = $("#menu2").offset().top;       //altura del menu       
+
+$(window).on("scroll",function(){
+if( $(window).scrollTop() > altura ){
+$("#menu2").addClass("fixed-top");
+$("#menu2").addClass("fixed-top-box-shadow");
+}
+else{
+$("#menu2").removeClass("fixed-top");
+$("#menu2").removeClass("fixed-top-box-shadow");
+}   
+});
+}
+
+
+<!-- Google tag (gtag.js) -->
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-T623BDZRSM");
+
+<!-- END Google tag -->
+
+});
+
+$('.autoplay-4').slick({
+dots: true,
+infinite: true,		
+autoplay: true,
+centerMode: true,
+variableWidth: true,	
+autoplaySpeed: 1500,		
+speed: 1500,
+slidesToShow: 7,
+slidesToScroll: 1,
+responsive: [
+{
+breakpoint: 1920,
+settings: {
+slidesToShow: 6,
+slidesToScroll: 1,
+infinite: true,
+dots: true,
+centerMode: true,
+variableWidth: true  
+}
+},    
+{
+breakpoint: 1440,
+settings: {
+slidesToShow: 5,
+slidesToScroll: 1,
+infinite: true,
+dots: true,
+centerMode: true,
+variableWidth: true  
+}
+},  
+{
+breakpoint: 1024,
+settings: {
+slidesToShow: 4,
+slidesToScroll: 1,
+infinite: true,
+dots: true,
+centerMode: true,
+variableWidth: true  
+}
+},  
+{
+breakpoint: 960,
+settings: {
+slidesToShow: 3,
+slidesToScroll: 1,
+infinite: true,
+dots: true,
+centerMode: true,
+variableWidth: true  
+}
+},
+{
+breakpoint: 720,
+settings: {
+slidesToShow: 2,
+slidesToScroll: 1,
+infinite: true,
+dots: true,
+centerMode: true,
+variableWidth: true  
+}
+},
+{
+breakpoint: 420,
+settings: {
+slidesToShow: 1,
+slidesToScroll: 1,
+infinite: true,
+dots: true,
+centerMode: true,
+variableWidth: true  
+}
+}
+// You can unslick at a given breakpoint now by adding:
+// settings: "unslick"
+// instead of a settings object
+]
+});
+function valida()
+{
+var sentence_inv = new Array ("\"", "'", " ", "*", "?", "¿", "¡", "!", "<", ">", "/>", "|", "and", "or", "xor", "&", "!=", "%", "=", "(", ")", "{", "}", "[", "]", "href", "HREF", "src", "SRC", "script", "SCRIPT", "<iframe", "</iframe>", "IFRAME", "iframe", "SELECT", "INSERT", "UPDATE", "DELETE", "DROP", "ALTER", "ANALIZE", "CREATE", "GRANT", "TRUNCATE", "REVOKE", "INVOKE", "COMMIT", "ROLLBACK", "EXEC", "CAST", "USE","SHOW", "BLOCK", "USER", "NEW", "select", "insert", "update", "delete", "drop", "alter", "analize", "create", "grant", "truncate", "revoke", "invoke", "commit", "rollback", "exec", "cast", "use", "show", "block", "user", "new");  
+var i; 
+var TamCadInv = sentence_inv.length;  
+var matricula = document.getElementById('txtEco');
+var matriculav = matricula.value;
+var contra = document.getElementById('txtContra');
+var contrav = contra.value;
+if(matriculav == '')
+{
+alert("\u2727 "+"Por favor, escriba su N"+'\u00fa'+"mero Econ"+'\u00f3'+"mico\n\n");
+matricula.focus();
+return false;
+}
+else if(isNaN(matriculav) && typeof matriculav != 'number'){
+alert("\u2727 "+"Por favor, ingrese solo N"+'\u00fa'+"meros\n\n");
+matricula.focus();
+return false;
+}
+/****************************/
+/****************************/
+for(i = 0; i < TamCadInv; i++)
+{
+if(matriculav.indexOf(sentence_inv[i]) != -1)
+{
+alert("\u2727 "+"Por favor, ingrese solo N"+'\u00fa'+"meros\n\n");
+matricula.focus();
+return false;
+}
+}
+/****************************/
+/****************************/
+if(contrav == '')
+{
+alert("\u2727 "+"Por favor, escriba su Contrase"+'\u00f1'+"a\n\n");
+contra.focus();
+return false;
+}
+
+/****************************/
+/****************************/
+for(i = 0; i < TamCadInv; i++)
+{
+if(contrav.indexOf(sentence_inv[i]) != -1)
+{
+alert("\u2727 "+"Por favor, ingrese caracteres validos\n\n");
+contra.focus();
+return false;
+}
+}
+/****************************/
+/****************************/
+return true;     
+}
+		
+</script> 	
+</body>
+</html>
